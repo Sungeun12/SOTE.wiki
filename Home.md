@@ -7,4 +7,5 @@ Welcome to the SOTE wiki!
 [회원가입](https://github.com/Sungeun12/SOTE/wiki/회원가입)
 <br/>
 [로그인](https://github.com/Sungeun12/SOTE/wiki/로그인)
-
+<br/>
+[프로필수정](https://github.com/Sungeun12/SOTE/wiki/프로필수정)
