@@ -19,3 +19,5 @@ Welcome to the SOTE wiki!
 [투표 만들기](https://github.com/Sungeun12/SOTE/wiki/투표만들기)
 <br/>
 [투표 삭제하기](https://github.com/Sungeun12/SOTE/wiki/투표삭제)
+<br/>
+[투표 결과 보기](https://github.com/Sungeun12/SOTE/wiki/투표결과보기)
