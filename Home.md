@@ -14,10 +14,36 @@ Welcome to the SOTE wiki!
 <br/>
 
 ## Vote
-[투표 리스트 전체 조회하기](https://github.com/Sungeun12/SOTE/wiki/투표리스트조회)
+[만들기](https://github.com/Sungeun12/SOTE/wiki/투표-생성)
 <br/>
-[투표 만들기](https://github.com/Sungeun12/SOTE/wiki/투표만들기)
+[전체 조회하기](https://github.com/Sungeun12/SOTE/wiki/투표-전체-조회)
 <br/>
-[투표 결과 보기](https://github.com/Sungeun12/SOTE/wiki/투표결과보기)
+[개별 조회하기](https://github.com/Sungeun12/SOTE/wiki/투표-개별-조회)
+<br/>
+[댓글 작성하기](https://github.com/Sungeun12/SOTE/wiki/완료된-투표-댓글-생성)
+<br/>
 
 ## Group
+
+[만들기](https://github.com/Sungeun12/SOTE/wiki/단체-생성)
+<br/>
+[수정하기](https://github.com/Sungeun12/SOTE/wiki/단체-수정)
+<br/>
+[전체 조회하기](https://github.com/Sungeun12/SOTE/wiki/단체-전체-조회)
+<br/>
+[개별 조회하기](https://github.com/Sungeun12/SOTE/wiki/단체-개별-조회)
+<br/>
+[멤버 관리하기](https://github.com/Sungeun12/SOTE/wiki/단체-멤버-관리)
+<br/>
+[공지사항 작성하기](https://github.com/Sungeun12/SOTE/wiki/공지사항-생성)
+<br/>
+[공지사항 조회하기](https://github.com/Sungeun12/SOTE/wiki/공지사항-조회)
+<br/>
+[가입 및 탈퇴 신청하기](https://github.com/Sungeun12/SOTE/wiki/단체-가입-및-탈퇴-신청)
+<br/>
+
+## Search
+[서비스 내 검색하기](https://github.com/Sungeun12/SOTE/wiki/서비스-검색)
+<br/>
+
+
