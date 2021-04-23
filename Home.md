@@ -10,6 +10,8 @@ Welcome to the SOTE wiki!
 <br/>
 [로그인](https://github.com/Sungeun12/SOTE/wiki/로그인)
 <br/>
+[로그인후내정보가져오기](https://github.com/Sungeun12/SOTE/wiki/유저정보가져오기)
+<br/>
 [프로필수정](https://github.com/Sungeun12/SOTE/wiki/프로필수정)
 <br/>
 
