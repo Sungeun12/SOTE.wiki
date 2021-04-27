@@ -4,17 +4,17 @@ Welcome to the SOTE wiki!
 ## API 문서
 
 ## User
-[회원가입(이메일 전송)](https://github.com/Sungeun12/SOTE/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85(%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%A0%84%EC%86%A1))
+[회원가입 (이메일 전송)](https://github.com/Sungeun12/SOTE/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85(%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%A0%84%EC%86%A1))
 <br/>
-[회원가입(이메일 인증번호 확인)](https://github.com/Sungeun12/SOTE/wiki/인증번호확인)
+[회원가입 (이메일 인증번호 확인)](https://github.com/Sungeun12/SOTE/wiki/인증번호확인)
 <br/>
 [회원가입](https://github.com/Sungeun12/SOTE/wiki/회원가입)
 <br/>
 [로그인](https://github.com/Sungeun12/SOTE/wiki/로그인)
 <br/>
-[로그인후내정보가져오기](https://github.com/Sungeun12/SOTE/wiki/유저정보가져오기)
+[로그인 후 내 정보 가져오기](https://github.com/Sungeun12/SOTE/wiki/유저정보가져오기)
 <br/>
-[프로필수정](https://github.com/Sungeun12/SOTE/wiki/프로필수정)
+[프로필 수정](https://github.com/Sungeun12/SOTE/wiki/프로필수정)
 <br/>
 
 ## Vote
@@ -49,15 +49,15 @@ Welcome to the SOTE wiki!
 <br/>
 
 ## Comment
-조회하기
-<br/>
-작성하기
-<br/>
-수정하기
-<br/>
-삭제하기
+CRUD
 <br/>
 공감 기능
+<br/>
+
+## Notification
+새로운 투표 알림
+<br/>
+멤버 가입 신청 알림
 <br/>
 
 ## Search
