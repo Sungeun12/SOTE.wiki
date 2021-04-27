@@ -20,11 +20,13 @@ Welcome to the SOTE wiki!
 ## Vote
 [만들기](https://github.com/Sungeun12/SOTE/wiki/투표-생성)
 <br/>
+[투표하기](https://github.com/Sungeun12/SOTE/wiki/투표수-수정)
+<br/>
 [전체 조회하기](https://github.com/Sungeun12/SOTE/wiki/투표-전체-조회)
 <br/>
 [개별 조회하기](https://github.com/Sungeun12/SOTE/wiki/투표-개별-조회)
 <br/>
-[댓글 작성하기](https://github.com/Sungeun12/SOTE/wiki/완료된-투표-댓글-생성)
+[주요 투표 조회하기](https://github.com/Sungeun12/SOTE/wiki/주요투표-조회)
 <br/>
 
 ## Group
@@ -44,6 +46,18 @@ Welcome to the SOTE wiki!
 [공지사항 조회하기](https://github.com/Sungeun12/SOTE/wiki/공지사항-조회)
 <br/>
 [가입 및 탈퇴 신청하기](https://github.com/Sungeun12/SOTE/wiki/단체-가입-및-탈퇴-신청)
+<br/>
+
+## Comment
+조회하기
+<br/>
+작성하기
+<br/>
+수정하기
+<br/>
+삭제하기
+<br/>
+공감 기능
 <br/>
 
 ## Search
