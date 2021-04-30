@@ -22,6 +22,8 @@ Welcome to the SOTE wiki!
 <br/>
 [투표하기](https://github.com/Sungeun12/SOTE/wiki/투표수-수정)
 <br/>
+[이미지 업로드](https://github.com/Sungeun12/SOTE/wiki/후보-이미지-업로드)
+<br/>
 [전체 조회하기](https://github.com/Sungeun12/SOTE/wiki/투표-전체-조회)
 <br/>
 [개별 조회하기](https://github.com/Sungeun12/SOTE/wiki/투표-개별-조회)
