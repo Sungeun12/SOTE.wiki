@@ -32,7 +32,7 @@ Welcome to the SOTE wiki!
 <br/>
 
 ## Group
-
+### Create, Read, Update
 [만들기](https://github.com/Sungeun12/SOTE/wiki/단체-생성)
 <br/>
 [수정하기](https://github.com/Sungeun12/SOTE/wiki/단체-수정)
@@ -41,14 +41,40 @@ Welcome to the SOTE wiki!
 <br/>
 [개별 조회하기](https://github.com/Sungeun12/SOTE/wiki/단체-개별-조회)
 <br/>
-[멤버 관리하기](https://github.com/Sungeun12/SOTE/wiki/단체-멤버-관리)
+
+### File Upload
+[이메일 파일 업로드](https://github.com/Sungeun12/SOTE/wiki/이메일-파일-업로드)
 <br/>
+[기타 파일 업로드](https://github.com/Sungeun12/SOTE/wiki/단체-파일-업로드)
+<br/>
+[이메일 파일 경로 수정](https://github.com/Sungeun12/SOTE/wiki/이메일-파일-경로-수정)
+<br/>
+
+### Member
+#### 1. 사용자의 요청으로
+[멤버 가입하기](https://github.com/Sungeun12/SOTE/wiki/단체-멤버-가입)
+<br/>
+[멤버 탈퇴하기](https://github.com/Sungeun12/SOTE/wiki/단체-멤버-탈퇴)
+<br/>
+
+#### 2. 매니저의 권한으로
+[멤버 등록하기](https://github.com/Sungeun12/SOTE/wiki/단체-멤버-등록)
+<br/>
+[멤버 강퇴하기](https://github.com/Sungeun12/SOTE/wiki/단체-멤버-탈퇴)
+<br/>
+
+### Manager
+[매니저 등록하기](https://github.com/Sungeun12/SOTE/wiki/단체-매니저-등록)
+<br/>
+[매니저 삭제하기](https://github.com/Sungeun12/SOTE/wiki/단체-매니저-삭제)
+<br/>
+
+### Notice
 [공지사항 작성하기](https://github.com/Sungeun12/SOTE/wiki/공지사항-생성)
 <br/>
-[공지사항 조회하기](https://github.com/Sungeun12/SOTE/wiki/공지사항-조회)
+[공지사항 삭제하기](https://github.com/Sungeun12/SOTE/wiki/공지사항-삭제)
 <br/>
-[가입 및 탈퇴 신청하기](https://github.com/Sungeun12/SOTE/wiki/단체-가입-및-탈퇴-신청)
-<br/>
+
 
 ## Comment
 CRUD
