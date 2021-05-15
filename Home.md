@@ -43,7 +43,7 @@ Welcome to the SOTE wiki!
 <br/>
 
 ### File Upload
-[파일 업로드 (이메일, 기타)](https://github.com/Sungeun12/SOTE/wiki/파일-업로드)
+[파일 업로드 (이메일, 기타)](https://github.com/Sungeun12/SOTE/wiki/단체-파일-업로드)
 <br/>
 [이메일 파일 경로 수정](https://github.com/Sungeun12/SOTE/wiki/이메일-파일-경로-수정)
 <br/>
