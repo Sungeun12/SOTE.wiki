@@ -43,24 +43,17 @@ Welcome to the SOTE wiki!
 <br/>
 
 ### File Upload
-[이메일 파일 업로드](https://github.com/Sungeun12/SOTE/wiki/이메일-파일-업로드)
-<br/>
-[기타 파일 업로드](https://github.com/Sungeun12/SOTE/wiki/단체-파일-업로드)
+[파일 업로드 (이메일, 기타)](https://github.com/Sungeun12/SOTE/wiki/파일-업로드)
 <br/>
 [이메일 파일 경로 수정](https://github.com/Sungeun12/SOTE/wiki/이메일-파일-경로-수정)
 <br/>
 
 ### Member
-#### 1. 사용자의 요청으로
-[멤버 가입하기](https://github.com/Sungeun12/SOTE/wiki/단체-멤버-가입)
+[사용자의 요청으로 멤버 가입하기](https://github.com/Sungeun12/SOTE/wiki/단체-멤버-가입)
 <br/>
-[멤버 탈퇴하기](https://github.com/Sungeun12/SOTE/wiki/단체-멤버-탈퇴)
+[매니저의 권한으로 멤버 등록하기](https://github.com/Sungeun12/SOTE/wiki/단체-멤버-등록)
 <br/>
-
-#### 2. 매니저의 권한으로
-[멤버 등록하기](https://github.com/Sungeun12/SOTE/wiki/단체-멤버-등록)
-<br/>
-[멤버 강퇴하기](https://github.com/Sungeun12/SOTE/wiki/단체-멤버-탈퇴)
+[멤버 탈퇴(강퇴)하기](https://github.com/Sungeun12/SOTE/wiki/단체-멤버-탈퇴)
 <br/>
 
 ### Manager
