@@ -20,7 +20,7 @@ Welcome to the SOTE wiki!
 ## Vote
 [만들기](https://github.com/Sungeun12/SOTE/wiki/투표-생성)
 <br/>
-[투표하기](https://github.com/Sungeun12/SOTE/wiki/투표수-수정)
+[투표하기](https://github.com/Sungeun12/SOTE/wiki/투표하기)
 <br/>
 [이미지 업로드](https://github.com/Sungeun12/SOTE/wiki/후보-이미지-업로드)
 <br/>
