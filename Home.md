@@ -63,7 +63,9 @@ Welcome to the SOTE wiki!
 <br/>
 
 ### Notice
-[공지사항 조회하기](https://github.com/Sungeun12/SOTE/wiki/공지사항-조회)
+[단체의 모든 공지사항 조회하기](https://github.com/Sungeun12/SOTE/wiki/공지사항-조회)
+<br/>
+[공지사항 개별 조회하기](https://github.com/Sungeun12/SOTE/wiki/공지사항-개별-조회)
 <br/>
 [공지사항 작성하기](https://github.com/Sungeun12/SOTE/wiki/공지사항-생성)
 <br/>
