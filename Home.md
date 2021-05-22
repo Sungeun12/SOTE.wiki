@@ -26,7 +26,7 @@ Welcome to the SOTE wiki!
 <br/>
 [전체 조회하기](https://github.com/Sungeun12/SOTE/wiki/투표-전체-조회)
 <br/>
-[개별 조회하기](https://github.com/Sungeun12/SOTE/wiki/투표-개별-조회) _new!_
+[개별 조회하기](https://github.com/Sungeun12/SOTE/wiki/투표-개별-조회)
 <br/>
 [주요 투표 조회하기](https://github.com/Sungeun12/SOTE/wiki/주요투표-조회)
 <br/>
@@ -39,7 +39,7 @@ Welcome to the SOTE wiki!
 <br/>
 [전체 조회하기](https://github.com/Sungeun12/SOTE/wiki/단체-전체-조회)
 <br/>
-[개별 조회하기](https://github.com/Sungeun12/SOTE/wiki/단체-개별-조회) _new!_
+[개별 조회하기](https://github.com/Sungeun12/SOTE/wiki/단체-개별-조회)
 <br/>
 
 ### File Upload
