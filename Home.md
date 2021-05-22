@@ -69,6 +69,8 @@ Welcome to the SOTE wiki!
 <br/>
 [공지사항 작성하기](https://github.com/Sungeun12/SOTE/wiki/공지사항-생성)
 <br/>
+[공지사항 수정하기](https://github.com/Sungeun12/SOTE/wiki/공지사항-수정)
+<br/>
 [공지사항 삭제하기](https://github.com/Sungeun12/SOTE/wiki/공지사항-삭제)
 <br/>
 
