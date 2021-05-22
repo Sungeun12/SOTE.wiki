@@ -26,7 +26,7 @@ Welcome to the SOTE wiki!
 <br/>
 [전체 조회하기](https://github.com/Sungeun12/SOTE/wiki/투표-전체-조회)
 <br/>
-[개별 조회하기](https://github.com/Sungeun12/SOTE/wiki/투표-개별-조회)
+[개별 조회하기](https://github.com/Sungeun12/SOTE/wiki/투표-개별-조회) _new!_
 <br/>
 [주요 투표 조회하기](https://github.com/Sungeun12/SOTE/wiki/주요투표-조회)
 <br/>
@@ -39,7 +39,7 @@ Welcome to the SOTE wiki!
 <br/>
 [전체 조회하기](https://github.com/Sungeun12/SOTE/wiki/단체-전체-조회)
 <br/>
-[개별 조회하기](https://github.com/Sungeun12/SOTE/wiki/단체-개별-조회)
+[개별 조회하기](https://github.com/Sungeun12/SOTE/wiki/단체-개별-조회) _new!_
 <br/>
 
 ### File Upload
@@ -63,6 +63,8 @@ Welcome to the SOTE wiki!
 <br/>
 
 ### Notice
+[공지사항 조회하기](https://github.com/Sungeun12/SOTE/wiki/공지사항-조회)
+<br/>
 [공지사항 작성하기](https://github.com/Sungeun12/SOTE/wiki/공지사항-생성)
 <br/>
 [공지사항 삭제하기](https://github.com/Sungeun12/SOTE/wiki/공지사항-삭제)
@@ -70,9 +72,11 @@ Welcome to the SOTE wiki!
 
 
 ## Comment
-CRUD
+[댓글 작성하기](https://github.com/Sungeun12/SOTE/wiki/댓글-생성)
 <br/>
-공감 기능
+[댓글 수정하기](https://github.com/Sungeun12/SOTE/wiki/댓글-수정)
+<br/>
+[댓글 삭제하기](https://github.com/Sungeun12/SOTE/wiki/댓글-삭제)
 <br/>
 
 ## Notification
@@ -86,3 +90,5 @@ CRUD
 <br/>
 
 
+
+***
