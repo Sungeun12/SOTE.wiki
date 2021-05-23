@@ -82,6 +82,8 @@ Welcome to the SOTE wiki!
 <br/>
 [댓글 삭제하기](https://github.com/Sungeun12/SOTE/wiki/댓글-삭제)
 <br/>
+[댓글 좋아요 기능](https://github.com/Sungeun12/SOTE/wiki/댓글-좋아요-기능)
+<br/>
 
 ## Notification
 새로운 투표 알림
