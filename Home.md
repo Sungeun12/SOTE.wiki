@@ -85,12 +85,6 @@ Welcome to the SOTE wiki!
 [댓글 좋아요 기능](https://github.com/Sungeun12/SOTE/wiki/댓글-좋아요-기능)
 <br/>
 
-## Notification
-새로운 투표 알림
-<br/>
-멤버 가입 신청 알림
-<br/>
-
 ## Search
 [서비스 내 검색하기](https://github.com/Sungeun12/SOTE/wiki/서비스-검색)
 <br/>
