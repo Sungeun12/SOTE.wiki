@@ -16,7 +16,7 @@ Welcome to the SOTE wiki!
 <br/>
 [프로필 수정](https://github.com/Sungeun12/SOTE/wiki/프로필수정)
 <br/>
-[사용자가 속한 단체 조회](https://github.com/Sungeun12/SOTE/wiki/사용자-단체-조회)
+[투표, 단체 조회](https://github.com/Sungeun12/SOTE/wiki/투표-단체-조회)
 
 ## Vote
 [만들기](https://github.com/Sungeun12/SOTE/wiki/투표-생성)
